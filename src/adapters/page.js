@@ -2,7 +2,7 @@ import PageSerializer from '#src/serializers/pageSerializer.js';
 
 export default class Page {
   static pageTypes = {};
-
+//stactic register will be a page type in this
   static register(pageType) {
     this.pageTypes[pageType.name] = pageType;
   }
